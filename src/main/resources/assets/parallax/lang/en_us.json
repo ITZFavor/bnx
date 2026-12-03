@@ -1,0 +1,6 @@
+{
+  "block.parallax.threshold": "Threshold",
+  "block.parallax.drift_door": "Drift Door",
+  "entity.parallax.void_figure": "The Tall Figure",
+  "item.parallax.void_figure_spawn_egg": "Tall Figure Spawn Egg"
+}

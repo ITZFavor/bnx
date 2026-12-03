@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "parallax",
+  "version": "${version}",
+  "name": "PARALLAX",
+  "description": "The world isn't broken. You're just seeing it differently.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.parallax.ParallaxMod"],
+    "client": ["com.parallax.client.ParallaxClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
